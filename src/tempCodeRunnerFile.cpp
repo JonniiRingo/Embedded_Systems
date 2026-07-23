@@ -1,11 +1,3 @@
-    // if (a > b){
-    //     printf("\na > b");
-    // }
-
-    // if (b < c){
-    //     printf("\nb < c");
-    // }
-
-    // if (a != b){
-    //     printf("\na != b -> %d", (a!=b));
-    // }
+    // v1.print();
+    // v2.print();
+    // v3.print();
