@@ -122,11 +122,16 @@ int main(){
     v2.print();
     v3.print();
 
+    cout << "\nAfter.. ";
+    v1.print();
+    v2.print();
+    v3.print();
+
     Vector2D sum;
 
     sum = v1 + v2 + v3;
 
-    cout << "\nSum = " << endl; 
+    cout << "\nSum = " ; 
     sum.print();
 
     cout << "\nDot product of v1.v2 = " << (v1 * v2);
